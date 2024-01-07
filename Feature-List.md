@@ -1,5 +1,5 @@
 # Feature List
-All Adventure, a clone of All trials, allows users to find their next adventure with the help of ratings and comments from others who share their interest of adventure.
+All Adventure, a clone of All trails, allows users to find their next adventure with the help of ratings and comments from others who share their interest of adventure.
 
 **1. Hosting(02/11/2024)**
 
