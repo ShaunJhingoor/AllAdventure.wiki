@@ -25,3 +25,6 @@ All Adventure, a clone of All trails, allows users to find their next adventure 
 **6. Search(02,21, 2 days)**
 * Users can search parks/trails based off of name or location 
 * Users can use this feature when logged out 
+
+**7. Production ReadMe (02/20 0.5 day)**
+* Have a readMe with code snippets and detailed explanations of my website
