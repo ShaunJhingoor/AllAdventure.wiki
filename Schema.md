@@ -15,7 +15,7 @@
 * has_many :reviews 
 * has_many :ratings 
 
-## reviews 
+## Reviews 
 
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
@@ -29,7 +29,7 @@
 * index on user_id 
 * belongs_to :user
 
-## ratings 
+## Ratings 
 
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
