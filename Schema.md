@@ -1,0 +1,49 @@
+# Postgres Database Schema 
+
+## Users
+| column name         | data type | details                   |
+|---------------------|-----------|---------------------------|
+| **id**              | bigint    | not null, primary key     |
+| **username**        | string    | not null, indexed, unique |
+| **email**           | string    | not null, indexed, unique |
+| **password_digest** | string    | not null                  |
+| **session_token**   | string    | not null, indexed, unique |
+| **created_at**      | datatime  | not null                  |
+| **updated_at**      | datatime  | not null                  |
+
+* index on username, email, session_token, unique: true
+* has_many :reviews 
+* has_many :ratings 
+
+## reviews 
+
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| **id**         | bigint    | not null, primary key          |
+| **body**       | string    | not null                       |
+| **user_id**    | integer   | not null, indexed, foreign key |
+| **created_at** | datatime  | not null                       |
+| **updated_at** | datatime  | not null                       |
+
+* user_id references users 
+* index on user_id 
+* belongs_to :user
+
+## ratings 
+
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| **id**         | bigint    | not null, primary key          |
+| **body**       | string    | not null                       |
+| **user_id**    | integer   | not null, indexed, foreign key |
+| **review_id**  | integer   | not null, indexed, foreign key |
+| **rating**     | integer   | not null, indexed              |
+| **created_at** | datatime  | not null                       |
+| **updated_at** | datatime  | not null                       |
+
+* user_id references users
+* review_id references reviews
+* both index on user_id and review_id
+* belongs_to :user 
+* belongs_to :review 
+* index on rating 
