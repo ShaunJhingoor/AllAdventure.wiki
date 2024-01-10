@@ -30,6 +30,7 @@
 * trail_id references trail
 * index on user_id 
 * belongs_to :user
+* belongs_to :trail
 
 ## Ratings 
 
@@ -48,6 +49,7 @@
 * both index on user_id, trail_id and review_id
 * belongs_to :user 
 * belongs_to :review 
+* belongs_to :trail
 * index on rating
 
 ## Trails 
