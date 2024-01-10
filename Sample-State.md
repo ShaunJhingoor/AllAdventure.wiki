@@ -1,41 +1,40 @@
 ``` javascript
 {
   entities: {
-    Reviews: {
+    chirps: {
       1: {
         id: 1,
-        body: "The view was beautiful. However, the trail was dirty and muddy",
-        userId: 5,
+        body: "bluebirds like blueberries",
+        authorId: 11,
       },
       2: {
         id: 2,
-        body: "This trail was terrible. Very crowded and not a clear path to walk",
-        userId: 25,
+        body: "bluebirds also like blue potatoes",
+        authorId: 25,
       },
       3: {
         id: 3,
-        body: "Love this trail a bit difficult for beginners, but a whole lot of fun",
-        userId: 6,
+        body: "bluebirds are more like fruit",
+        authorId: 11,
       }
     },
     users: {
-      5: {
-        id: 5,
-        username: "hiking",  
-        email: "Nothing_but_hikes@aa.io"
+      11: {
+        id: 11,
+        username: "blue_macaw",
+        imgUrl: null       
       },
-      6: {
-        id: 6,
-        username: "adventure",
-        email: "adventure@aa.io
+      25: {
+        id: 25,
+        username: "blue_toucan",
+        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
     likes: {
         1: {
            id: 1, 
-           userId: 5,
-           reviewId: 1,
-           rating: 3
+           userId: 2,
+           chirpId: 1
         }
     }
   },
@@ -45,13 +44,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    signup: ["Username already in use"],
-    signup: ["Password already in use"],
-    signup: ["Email is not in correct format"],
-    signup: ["Email is in use"],
-    signup: ["Password does not meet minimum security level"],
-    reviewsForm: ["Reviews body cannot be blank"]
+    chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 5 }
+  session: { currentUserId: 25 }
 }
 ```
