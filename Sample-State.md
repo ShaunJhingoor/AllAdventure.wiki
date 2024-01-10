@@ -33,7 +33,7 @@
     likes: {
         1: {
            id: 1, 
-           userId: 2,
+           userId: 5,
            reviewId: 1,
            rating: 3
         }
@@ -44,7 +44,7 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect username or password"],
     signup: ["Username already in use"],
     signup: ["Password already in use"],
     signup: ["Email is not in correct format"],
@@ -52,6 +52,6 @@
     signup: ["Password does not meet minimum security level"],
     reviewsForm: ["Reviews body cannot be blank"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 5 }
 }
 ```
