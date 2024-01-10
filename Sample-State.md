@@ -52,6 +52,6 @@
     signup: ["Password does not meet minimum security level"],
     reviewsForm: ["Reviews body cannot be blank"]
   },
-  session: { currentUserId: 5 },
+  session: { currentUserId: 5 }
 }
 ```
