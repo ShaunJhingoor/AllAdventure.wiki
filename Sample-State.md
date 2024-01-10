@@ -44,7 +44,7 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username or password"],
+    login: ["Incorrect username/password combination"],
     signup: ["Username already in use"],
     signup: ["Password already in use"],
     signup: ["Email is not in correct format"],
