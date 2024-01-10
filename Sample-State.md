@@ -22,12 +22,12 @@
       5: {
         id: 5,
         username: "hiking",  
-        email: "Nothing_but_hikes@aa.io",
+        email: "Nothing_but_hikes@aa.io"
       },
       6: {
         id: 6,
         username: "adventure",
-        email: "adventure@aa.io",
+        email: "adventure@aa.io"
       }
     },
     likes: {
