@@ -34,7 +34,6 @@
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
 | **id**         | bigint    | not null, primary key          |
-| **body**       | string    | not null                       |
 | **user_id**    | integer   | not null, indexed, foreign key |
 | **review_id**  | integer   | not null, indexed, foreign key |
 | **rating**     | integer   | not null, indexed              |
