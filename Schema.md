@@ -45,4 +45,16 @@
 * both index on user_id and review_id
 * belongs_to :user 
 * belongs_to :review 
-* index on rating 
+* index on rating
+
+## Trails 
+ column name       | data type | details                       |
+|-----------------|-----------|--------------------------------|
+| **id**           | bigint    | not null, primary key         |
+| **name**         | string    | not null                      |
+| **description**  | string    | not null                      |
+| **location**     | string    | not null                      |
+| **difficulty**   | string    | not null                      |
+| **length**       | float     | not null                      |
+| **created_at**   | datatime  | not null                      |
+| **updated_at**   | datatime  | not null                      | 
