@@ -44,13 +44,13 @@
     modal: true/false
   },
   errors: {
+    login: ["Incorrect username/password combination"],
     signup: ["Username already in use"],
     signUp: ["Password already in use"],
     signUp: ["Email is not in correct format"],
     signUp: ["Email is in use"],
     signUp: ["Password does not meet minimum security level"],
-    reviewsForm: ["Reviews body cannot be blank"],
-    login: ["Incorrect username/password combination"],
+    reviewsForm: ["Reviews body cannot be blank"]
   },
   session: { currentUserId: 25 }
 }
