@@ -9,7 +9,7 @@
 | **password_digest** | string    | not null                  |
 | **session_token**   | string    | not null, indexed, unique |
 | **created_at**      | datatime  | not null                  |
-| **updated_at /**      | datatime  | not null                  |
+| **`updated_at`**      | datatime  | not null                  |
 
 * index on username, email, session_token, unique: true
 * has_many :reviews 
