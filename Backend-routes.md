@@ -22,14 +22,6 @@
 * `PATCH api/reviews/:id` - can edit a review
 * `DELETE api/reviews/:id` - remove a review
 
-### `ratings` 
-
-* `GET api/ratings` - return relevant ratings (filtered by strong params)
-* `GET api/rating/:id` - returns specific rating
-* `POST api/rating` - can create a rating
-* `PATCH api/reviews/:id` - can edit a rating
-* `DELETE api/reviews/:id` - remove a rating
-
 ### `trails` 
 
 * `GET api/trails` - can see all the trails 
