@@ -31,6 +31,7 @@
 * index on user_id 
 * belongs_to :user
 * belongs_to :trail
+* has_many :rating
 
 ## Ratings 
 
