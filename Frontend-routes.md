@@ -18,10 +18,6 @@
 
      * `ReviewIndexItem`
 
-  * `RatingIndex`
-
-     * `RatingIndexItem`
-
 * `/trails`
 
   * `TrailIndex`
@@ -36,10 +32,6 @@
 
      * `ReviewIndexItem`
 
-  * `RatingIndex`
-
-     * `RatingIndexItem`
-
 * `reviews/new` 
 
   * `ReviewForm`
@@ -51,15 +43,3 @@
 * `reviews/:reviewId/edit`
 
   * `ReviewForm`
-
-* `ratings/new` 
-
-  * `RatingForm`
-
-* `ratings/:ratingId`
-
-  * `RatingShow`
-
-* `ratings/:ratingId/edit`
-
-  * `RatingForm`
