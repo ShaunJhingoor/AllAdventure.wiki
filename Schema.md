@@ -41,7 +41,7 @@
 | **`user_id`**    | integer   | not null, indexed, foreign key |
 | **`trail_id`**   | integer   | not null, indexed, foreign key |
 | **`review_id`**  | integer   | not null, indexed, foreign key |
-| **`rating`**     | integer   | not null, indexed              |
+| **`rating`**     | float     | not null, indexed              |
 | **`created_at`** | datatime  | not null                       |
 | **`updated_at`** | datatime  | not null                       |
 
