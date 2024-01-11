@@ -13,13 +13,27 @@
      * `ReviewIndexItem`
   * `RatingIndex`
      * `RatingIndexItem`
+
 * `users/:userId` 
   * `ReviewIndex`
      * `ReviewIndexItem`
   * `RatingIndex`
      * `RatingIndexItem`
+
 * `reviews/new` 
   * `ReviewForm`
-* `reviews/:review`
+
+* `reviews/:reviewId`
+  * `ReviewShow`
+
+* `reviews/:reviewId/edit`
+  * `ReviewForm`
+
 * `ratings/new` 
+  * `RatingForm`
+
+* `ratings/:ratingId`
+  * `RatingShow`
+
+* `ratings/:ratingId/edit`
   * `RatingForm`
