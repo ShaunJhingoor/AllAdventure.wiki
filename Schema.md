@@ -1,6 +1,6 @@
 # Postgres Database Schema 
 
-## Users
+## `users`
 | column name           | data type | details                   |
 |-----------------------|-----------|---------------------------|
 | **`id`**              | bigint    | not null, primary key     |
@@ -15,7 +15,7 @@
 * has_many :reviews 
 
 
-## Reviews 
+## `reviews` 
 
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
@@ -34,7 +34,7 @@
 * belongs_to :trail
 
 
-## Trails 
+## `trails` 
  column name         | data type | details                       |
 |--------------------|-----------|--------------------------------|
 | **`id`**           | bigint    | not null, primary key         |
