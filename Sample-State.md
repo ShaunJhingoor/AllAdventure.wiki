@@ -58,11 +58,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    signup: ["Username already in use"],
-    signup: ["Password already in use"],
-    signup: ["Email is not in correct format"],
-    signup: ["Email is in use"],
-    signup: ["Password does not meet minimum security level"],
+    signup: ["Username or password already in use"],
     reviewsForm: ["Reviews body cannot be blank"]
   },
   session: { currentUserId: 5 }
