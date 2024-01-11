@@ -6,3 +6,4 @@ Welcome to the All Adventure wiki!
 * [[Schema]]
 * [[Sample State]]
 * [[Backend routes]]
+* [[Frontend routes]]
