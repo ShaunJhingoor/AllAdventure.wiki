@@ -14,6 +14,12 @@
   * `RatingIndex`
      * `RatingIndexItem`
 
+* `/trails`
+  * `TrailIndex`
+
+* `/trails/:trailId` 
+  * `TrailShow`
+
 * `users/:userId` 
   * `ReviewIndex`
      * `ReviewIndexItem`
