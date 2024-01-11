@@ -6,16 +6,19 @@
         id: 1,
         body: "The view was beautiful. However, the trail was dirty and muddy",
         userId: 5,
+        trailId: 1,
       },
       2: {
         id: 2,
         body: "This trail was terrible. Very crowded and not a clear path to walk",
         userId: 25,
+        trailId: 1,
       },
       3: {
         id: 3,
         body: "Love this trail a bit difficult for beginners, but a whole lot of fun",
-        userId: 6,
+        userId: 6, 
+        trailId: 1,
       }
     },
     users: {
@@ -30,12 +33,22 @@
         email: "adventure@aa.io"
       }
     },
-    likes: {
+    ratings: {
         1: {
            id: 1, 
            userId: 5,
            reviewId: 1,
+           trailId: 1,
            rating: 3
+        }
+    }, 
+  trails: {
+        1: {
+           id: 1,
+           name: "Hempstead Loop", 
+           description: "Casual hike with a water front view", 
+           difficulty: "easy",
+           length: "3.2",
         }
     }
   },
