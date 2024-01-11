@@ -6,11 +6,11 @@
 
 * `/login` 
 
-  * `Sessionform`
+  * `loginForm`
 
 * `/signup`
 
-  * `Sessionform`
+  * `signupForm`
 
 * `/feed`
 
